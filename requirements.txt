@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+pyttsx3
+pygame
+numpy
+requests
+RPi.GPIO
+adxl345
