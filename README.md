@@ -42,3 +42,4 @@ The camera captures frames and MediaPipe detects hand landmarks. The detected fi
 
 ## Note
 This repository is based on the final-year project code provided by the project author. Hardware-specific setup, sensor wiring and local credentials must be configured separately.
+## Project Author
