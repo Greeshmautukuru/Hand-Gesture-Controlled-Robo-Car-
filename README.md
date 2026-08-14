@@ -29,10 +29,8 @@ Hand-Gesture-Controlled-Robo-Car/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-└── songs/
-    ├── song 1.mp3
-    └── song 2.mp3
-```
+
+Music files are stored separately on the hardware/memory card and are not included in this repository.
 
 ## Important Security Note
 The original project document contained email and Telegram credentials. They have been removed from `main.py` before uploading this repository. Replace the placeholder values with your own credentials only in your local copy, and do not commit real passwords, bot tokens, or chat IDs to GitHub.
